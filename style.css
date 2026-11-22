@@ -259,3 +259,29 @@ h1,h2,h3{font-family:var(--titre);line-height:1.05;letter-spacing:-.02em}
   .hero::before,.hero__texte .tag,.hero__texte h1 span,.hero__texte p.t{animation:none}
   .hero__trait{animation:none;width:140px}
   .js .reveal{opacity:1;transform:none;transition:none}
+a.act,a.projet{display:block;text-decoration:none;color:inherit}
+.act__img,.photo{position:relative;overflow:hidden}
+.act__img{display:grid;place-items:center;font-size:3rem}
+.act__img img,.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lire{display:inline-block;margin-top:.9rem;font-weight:600;color:var(--vert)}
+.lire::after{content:" →"}
+a.act:hover .lire,a.projet:hover .lire{color:var(--vc)}
+.sous2{font-size:1.6rem;margin:3.5rem 0 1.4rem}
+
+.detail{padding:calc(76px + 3rem) 0 5rem;min-height:70vh}
+.retour{display:inline-block;margin-bottom:1.6rem;font-weight:600;color:var(--vert);text-decoration:none}
+.retour:hover{color:var(--vc)}
+.detail__tags{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.detail__titre{font-size:clamp(2rem,5vw,3.4rem);color:var(--vert);margin-bottom:1.5rem}
+.detail__media{position:relative;display:grid;place-items:center;font-size:5rem;aspect-ratio:16/8;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,var(--vc),var(--vert));margin-bottom:2rem}
+.detail__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.detail__texte p{margin-bottom:1rem;max-width:68ch}
+.detail__bloc{margin-top:2.5rem}
+.detail__bloc h2{font-size:1.5rem;color:var(--vert);margin-bottom:1rem}
+.galerie{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.galerie img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.detail video{display:block;width:min(360px,100%);border-radius:18px;background:#000;box-shadow:0 12px 36px rgba(0,0,0,.25)}
+.detail__contact{background:var(--papier);border-left:5px solid var(--or);border-radius:14px;padding:1.2rem 1.5rem;max-width:520px}
+.detail__contact a{color:var(--vert);font-weight:600}
+.partage{display:inline-block;margin-top:2.5rem;padding:.8rem 1.5rem;border-radius:999px;background:#25D366;color:#fff;font-weight:600;text-decoration:none}
+@media (max-width:720px){.detail__media{aspect-ratio:16/10}}
