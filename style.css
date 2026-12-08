@@ -264,3 +264,5 @@ h1,h2,h3{font-family:var(--titre);line-height:1.05;letter-spacing:-.02em}
   .hero__trait{animation:none;width:140px}
   .js .reveal{opacity:1;transform:none;transition:none}
 }
+.rea__lien{display:block;margin-top:.8rem;font-size:.92rem;font-weight:600;color:var(--or);text-decoration:underline;text-underline-offset:4px}
+.rea{margin-top:3.5rem;padding-top:3.5rem;border-top:3px solid var(--or)}
